@@ -1,0 +1,14 @@
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\bin\Debug\net10.0\GaussianElimination.exe
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\bin\Debug\net10.0\GaussianElimination.deps.json
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\bin\Debug\net10.0\GaussianElimination.runtimeconfig.json
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\bin\Debug\net10.0\GaussianElimination.dll
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\bin\Debug\net10.0\GaussianElimination.pdb
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\GaussianElimination.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\GaussianElimination.AssemblyInfoInputs.cache
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\GaussianElimination.AssemblyInfo.cs
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\GaussianElimination.csproj.CoreCompileInputs.cache
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\GaussianElimination.dll
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\refint\GaussianElimination.dll
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\GaussianElimination.pdb
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\GaussianElimination.genruntimeconfig.cache
+C:\Users\brumi\Desktop\coding\Trnecka_semestralni_prace\obj\Debug\net10.0\ref\GaussianElimination.dll
